@@ -31,3 +31,6 @@ python -m unittest discover -s tests -t .
 ```
 .venv\Scripts\python -m PyInstaller --noconfirm --onefile --windowed --name SimuladorSCADA main.py
 ```
+
+## Licença
+[MIT](LICENSE)
